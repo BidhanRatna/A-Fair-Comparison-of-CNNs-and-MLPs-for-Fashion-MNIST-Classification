@@ -1,0 +1,2 @@
+# A-Fair-Comparison-of-CNNs-and-MLPs-for-Fashion-MNIST-Classification
+How does a convolutional neural network (CNN) compare with a fully connected multilayer perceptron (MLP) on Fashion-MNIST classification when both receive comparable training and hyperparameter-tuning budgets? We will test whether the CNN’s explicit use of local spatial relationships improves accuracy enough to justify its additional computation.
