@@ -1,0 +1,4 @@
+seed,cnn_minus_mlp,ci_lower,ci_upper,bootstrap_repetitions
+42,0.0371,0.0313,0.0429,5000
+123,0.025,0.0194,0.0306,5000
+2026,0.0297,0.0242,0.0352,5000
